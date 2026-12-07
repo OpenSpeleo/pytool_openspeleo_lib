@@ -31,7 +31,7 @@ dev = [
     "lxml>=6.0,<7",
     # File encryption/decryption
     "python-dotenv>=1.2.2,<2",
-    "cryptography>=50.0.0,<51",
+    "cryptography>=50.0.0,<52",
 ]
 
 [project]
